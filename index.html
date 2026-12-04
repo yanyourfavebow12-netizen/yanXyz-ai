@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7fb">
+  <meta name="description" content="yanXyz AI - asisten AI untuk membantu ide, belajar, dan pekerjaan.">
+  <title>yanXyz AI</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">y</div>
+        <div><strong>yanXyz <span>AI</span></strong><small>Your everyday assistant</small></div>
+      </div>
+      <button class="new-chat" id="newChat"><span>＋</span> Chat baru</button>
+      <div class="side-label">MENU</div>
+      <button class="side-link active"><span>▤</span> Percakapan</button>
+      <button class="side-link" id="clearHistory"><span>◷</span> Hapus riwayat</button>
+      <div class="sidebar-bottom">
+        <div class="status-dot"></div>
+        <div><strong>yanXyz AI</strong><small id="statusText">Memeriksa layanan...</small></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Buka menu">☰</button>
+        <div class="top-title">Ruang kerja AI <span class="online-pill"><i></i> Online</span></div>
+        <button class="profile" title="yanXyz AI">y</button>
+      </header>
+
+      <section class="workspace">
+        <div class="welcome" id="welcome">
+          <div class="welcome-icon">✳</div>
+          <p class="eyebrow">SELAMAT DATANG DI YANXYZ</p>
+          <h1>Ada yang bisa<br><span>saya bantu?</span></h1>
+          <p class="welcome-sub">Tanyakan apa saja, mulai dari mencari ide, belajar, sampai membantu pekerjaanmu.</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="Jelaskan kecerdasan buatan dengan bahasa sederhana."><span>✦</span><b>Belajar sesuatu</b><small>Jelaskan topik yang sulit</small></button>
+            <button class="suggestion" data-prompt="Bantu saya membuat ide proyek website yang menarik."><span>⌘</span><b>Cari inspirasi</b><small>Temukan ide baru</small></button>
+            <button class="suggestion" data-prompt="Buatkan contoh kode HTML, CSS, dan JavaScript untuk pemula."><span>{ }</span><b>Bantu coding</b><small>Teman untuk membuat kode</small></button>
+            <button class="suggestion" data-prompt="Bantu saya merangkum materi menjadi poin-poin singkat."><span>▤</span><b>Ringkas materi</b><small>Ambil inti pembahasan</small></button>
+          </div>
+        </div>
+
+        <div class="chat-area hidden" id="chatArea" aria-live="polite"></div>
+
+        <div class="composer-wrap">
+          <form class="composer" id="chatForm">
+            <textarea id="prompt" rows="1" maxlength="6000" placeholder="Ketik pesan untuk yanXyz AI..." aria-label="Pesan untuk yanXyz AI"></textarea>
+            <div class="composer-footer">
+              <span class="hint">AI dapat membuat kesalahan. Periksa informasi penting.</span>
+              <button class="send-button" id="sendButton" type="submit" aria-label="Kirim pesan"><span>↑</span></button>
+            </div>
+          </form>
+          <p class="powered">Didukung oleh AI · yanXyz AI</p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>
